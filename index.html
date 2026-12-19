@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luis Mejías · Portfolio</title>
+  <meta name="description" content="Portfolio de Luis Mejías: webs, apps móviles y apps de escritorio." />
+  <meta name="theme-color" content="#060607" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-booting">
+  <!-- Fondo -->
+  <canvas id="mana" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-vignette" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Arranque del sistema -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot__box">
+      <div class="boot__line">&gt; Conectando con el sistema…</div>
+      <div class="boot__line">&gt; Sincronizando datos del jugador…</div>
+      <div class="boot__line">&gt; Cargando misiones completadas…</div>
+      <div class="boot__line">&gt; Verificación completada.</div>
+      <div class="boot__bar"><span></span></div>
+      <div class="boot__welcome">Bienvenido, visitante</div>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#inicio" id="brand"><b>[</b><span id="brand-name">Portfolio</span><b>]</b></a>
+    <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <ul class="nav__links" id="nav-links"></ul>
+    <span class="nav__level" id="nav-level">EXP 0%</span>
+    <div class="exp" aria-hidden="true"><span id="exp-bar"></span></div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div class="levelup" id="levelup" aria-hidden="true"><span>LEVEL UP</span></div>
+
+  <!-- Configuración (Supabase + slug), datos de respaldo, render y efectos -->
+  <script src="js/config.js"></script>
+  <script src="js/fallback-data.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

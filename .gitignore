@@ -1,0 +1,23 @@
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars*
+!.dev.vars.example
+
+# Variables de entorno
+.env*
+!.env.example
+
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Credenciales
+.npmrc
